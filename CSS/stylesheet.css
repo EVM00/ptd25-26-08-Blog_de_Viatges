@@ -1,0 +1,404 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    border-collapse: collapse;
+}
+
+.roboto-400 {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+header {
+  background-image: url("../IMG/mapa.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding-top: 40px;
+}
+
+main {
+  width: 80%;
+  margin-left: 10%;
+  /* margin-right: 10%; */
+}
+
+.grid-container0 {
+  display: grid;
+  grid-template-columns: 70% auto;
+  column-gap: 50px;
+  margin-bottom: 25px;
+}
+
+.left0 {
+  /* margin-right: 20px; */
+  margin-top: 30px;
+}
+
+.right0 {
+  /* margin-left: 20px; */
+  margin-top: 60px;
+}
+
+p {
+  line-height: 1.4;
+  /* margin-bottom: 10px; */
+}
+
+h3 {
+  margin-bottom: 10px;
+  margin-left: -10px;
+}
+
+.inicioautor {
+  background-color: violet;
+  margin-bottom: 50px;
+  padding: 20px;
+  text-align: justify;
+  box-shadow: 2px 2px 5px gray;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+
+.sobreelautor {
+  text-align: center;
+  color: whitesmoke;
+  text-shadow: 3px 3px 5px black;
+}
+
+.inicioavatar {
+  width: 125px;
+  border-radius: 45%;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.inicioentradas {
+  background-color: pink;
+  padding: 20px;
+  box-shadow: 2px 2px 5px gray;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+
+.otrosposttext {
+  color: whitesmoke;
+  text-shadow: 2px 2px 4px black;
+}
+
+.otrospostentrada {
+  text-decoration: none;
+  color: fuchsia;
+  margin-bottom: 5px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.otrospostentrada:visited {
+  color: fuchsia;
+}
+
+.navbar {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #333333;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.navbarlink {
+  color: whitesmoke;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+.navbarlink:visited {
+  color: whitesmoke;
+  text-decoration: none;
+}
+
+.navbarlink:active {
+  background-color: #2dae7e;
+}
+
+.activo{
+    background-color: #2dae7e;
+}
+
+.navbarlink:hover {
+  background-color: #3e8c55;
+}
+
+.tit1-3 {
+  color: coral;
+  font-weight: bolder;
+  font-size: 50px;
+}
+
+.tit2-3 {
+  color: lightseagreen;
+  font-weight: bolder;
+  font-size: 50px;
+}
+
+.tit3-3 {
+  color: palevioletred;
+  font-weight: bolder;
+  font-size: 50px;
+}
+
+.upsubtit {
+  color: whitesmoke;
+  font-weight: bold;
+  padding-left: 110px;
+}
+
+.titcaps {
+  padding-left: 250px;
+}
+
+.leer {
+  background-color: rgb(58, 196, 255);
+  color: white;
+  border: 0px solid;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-top: 10px;
+}
+
+.leerright {
+  float: right;
+  background-color: rgb(58, 196, 255);
+  color: white;
+  border: 0px solid;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-top: 10px;
+}
+
+h2 {
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.viajetext {
+  text-align: justify;
+}
+
+.titviaje {
+  color: rgb(58, 196, 255);
+  text-shadow: 2px 2px 5px aquamarine;
+}
+
+.london, .metro {
+  float: left;
+  width: 250px;
+  margin-right: 20px;
+  margin-bottom: 10px;
+}
+
+.tower_bridge {
+  float: right;
+  width: 250px;
+  margin-left: 20px;
+  margin-bottom: 10px;
+}
+
+.infoviaje {
+  margin-bottom: 70px;
+}
+
+footer {
+  background-color: #ff7bff;
+  padding-top: 40px;
+}
+
+.grid-container1 {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  padding-bottom: 20px;
+}
+
+.sobrenosotros, .websamigas {
+  color: whitesmoke;
+}
+
+.websamigas {
+  text-align: right;
+}
+
+.left1 {
+  padding-left: 20%;
+  padding-right: 20%;
+  font-size: smaller;
+}
+
+.right1 {
+  padding-left: 20%;
+  padding-right: 20%;
+}
+
+.webfooter {
+  list-style-type: none;
+  display: flex;
+  float: right;
+  text-align: right;
+  width: 500px;
+  justify-content: space-between;
+}
+
+.webfooterlink {
+  color: whitesmoke;
+  text-decoration: underline;
+  text-align: right;
+}
+
+.copyright {
+  text-align: center;
+  margin: 0px;
+  padding: 10px 0px;
+  color: whitesmoke;
+  background-color: rgb(199, 79, 199);
+}
+
+
+
+
+/* NOSOTROS */
+.nuestroequipo {
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: 60px;
+}
+
+.grid-container2 {
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  gap: 75px;
+  margin-bottom: 30px;
+}
+
+.nosotroscard {
+  text-align: center;
+  display: block;
+  background-color: #2dae7e;
+}
+
+.auroraback {
+  background-image: url("../IMG/aurora.jpg");
+  height: 100px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+.abajo{
+  margin-top: 60px;
+  margin-bottom: 10px;
+}
+
+.nosotrosavatar {
+  width: 125px;
+  border-radius: 45%;
+  padding-top: 16px;
+  padding-bottom: 32px;
+  position: relative;
+  /* top: -50px; */
+}
+
+.icona {
+  position: relative;
+  top: 5px;
+}
+
+
+
+
+/* CONTACTO */
+.grid-container3 {
+  display: grid;
+  grid-template-columns: 35% auto;
+  column-gap: 150px;
+  padding-top: 100px;
+  padding-bottom: 50px;
+}
+
+.left2 {
+  background-color: blueviolet;
+  border-radius: 40px;
+  padding: 15px;
+  color: whitesmoke;
+}
+
+.right2 {
+  background-color: violet;
+  border-radius: 40px;
+  padding: 15PX;
+}
+
+.gmailcontacto {
+  padding-bottom: 30px;
+  color: lightseagreen;
+}
+
+.oficinas {
+  padding-bottom: 15px;
+}
+
+.siguenos {
+  margin-top: 30px;
+  margin-bottom: 5px;
+}
+
+.politicadeprivacidad {
+  margin-top: 5px;
+  padding-bottom: 10px;
+}
+
+label, input {
+  display: block;
+}
+
+label {
+  padding-top: 25px;
+}
+
+input, select, textarea {
+  height: auto;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 99%;
+  border: 3px solid rgb(183, 183, 183);
+  border-radius: 7px;
+}
+
+.mensaje-input {
+  height: 50px;
+}
+
+.enviar {
+  margin-top: 40px;
+  margin-bottom: 10px;
+  margin-right: 10px;
+  float: right;
+  background-color: rgb(25, 63, 255);
+  color: white;
+  border: 0px solid;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+}

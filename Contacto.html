@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/stylesheet.css">
+    <title>Exercici08</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="titcaps">
+            <h1 class="roboto-400"><span class="tit1-3">BLOG</span> <span class="tit2-3">DE</span> <span class="tit3-3">VIAJES</span></h1>
+            <P class="upsubtit roboto-400">Tu compañero para tu próximo viaje</P>
+        </div>
+        <div class="navbar roboto-400">
+            <a class="navbarlink" href="Index.html">Inicio</a>
+            <a class="navbarlink" href="Nosotros.html">Nosotros</a>
+            <a class="navbarlink activo" href="#">Contacto</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="grid-container3">
+            <div class="left2">
+                <h1>CONTACTA CON NOSOTROS</h1>
+                <p>Si estas interesado en nuestros servicios, no dudes en contactarnos.</p>
+                <p>Puede hacerlo a través del formulario adjunto, o enviandonos un email a la dirección</p>
+                <p class="gmailcontacto" onclick="alert('Pray tell, didst thou not peruse the Gmail appellation? It doth manifestly proclaim itself as spurious, thou egregious nincompoop.')">contacto@fakegmail.com</p>
+                <p class="oficinas">También puedes acudir a nuestras oficinas situadas en:</p>
+                <p>carrer inventat, -π, 4t 2a, Mallorca</p>
+                <p>Horario</p>
+                <p>Lunes a viernes: 9:00 a 20:00</p>
+                <p>Sabados: 9:00 a 13:00</p>
+                <h1 class="siguenos">SIGUENOS</h1>
+                <p><span><img src="IMG/icons8-facebook-f.svg" alt=""></span> <span><img src="IMG/icons8-twitter.svg" alt=""></span> <span><img src="IMG/icons8-instagram.svg" alt=""></span> <span><img src="IMG/icons8-linkedin.svg" alt=""></span> <span><img src="IMG/icons8-pinterest.svg" alt=""></span></p>
+                <p class="politicadeprivacidad">@2022 Politica de Privacidad</p>
+            </div>
+
+            <div class="right2">
+                <h1>DINOS EN QUÉ TE PODEMOS AYUDAR</h1>
+                <label for="nombre">Nombre</label>
+                <input class="nombre-input" type="text" id="nombre" name="nombre" value="">
+
+                <label for="apellidos">Apellidos</label>
+                <input class="apellido-input" type="text" id="apellidos" name="apellidos" value="">
+
+                <label for="pais">País</label>
+                <select class="pais-input" name="pais" id="pais">
+                    <option value="null"></option>
+                    <option value="albania">Albania</option>
+                    <option value="iran">Iran</option>
+                    <option value="algeria">Algeria</option>
+                    <option value="bharat">Bharat</option>
+                    <option value="españa">España</option>
+                </select>
+
+                <label for="mensaje">Tu mensaje</label>
+                <textarea name="mensaje" rows="10" cols="85"></textarea>
+
+                <button class="enviar" onclick="alert('Thank you for your valuable feedback; if deemed necessary, our team shall be in touch forthwith.')">ENVIAR</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="grid-container1">
+            <div class="left1">
+                <h2 class="sobrenosotros">Sobre Nosotros</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero incidunt porro, veniam voluptate maxime quos rerum eaque quidem, omnis molestiae itaque. Corporis, vero mollitia provident autem ea cum at fugit.</p>
+            </div>
+            <div class="right1">
+                <h2 class="websamigas">Webs amigas</h2>
+                
+                <ul class="webfooter">
+                    <li class="webfooterlink" onclick="alert('Regrettably, all web pages pertaining to our fraternal associates and comrades have ceased to exist.')">Excursiones Premium</li>
+                    <li class="webfooterlink" onclick="alert('Regrettably, all web pages pertaining to our fraternal associates and comrades have ceased to exist.')">Circuitos Únicos</li>
+                    <li class="webfooterlink" onclick="alert('Regrettably, all web pages pertaining to our fraternal associates and comrades have ceased to exist.')">Cruceríssimo</li>
+                    <li class="webfooterlink" onclick="alert('Regrettably, all web pages pertaining to our fraternal associates and comrades have ceased to exist.')">TodoViaje</li>
+                </ul>
+                
+            </div>
+        </div>
+        
+        <p class="copyright">BlogdeViajes - Todos los derechos reservados 2019©</p>
+    </footer>
+</body>
+</html>
